@@ -1,2 +1,2 @@
 print("Hi git")
-print("Feature zars aktīvs")
+print("Feature zars aktīvs konflikts masterssss")
